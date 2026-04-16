@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tsuru</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+
+    <aside class="sidebar">
+      <h1 class="logo">Tsuru</h1>
+
+      <nav class="menu">
+        <a href="#">Dashboard</a>
+        <a href="#">Habits</a>
+        <a href="#">Daily Tasks</a>
+        <a href="#">Notes</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+
+      <section class="summary">
+  <div class="summary-card">
+    <h4>Total Habits</h4>
+    <p id="totalHabits">0</p>
+  </div>
+
+  <div class="summary-card">
+    <h4>Completed Today</h4>
+    <p id="completedToday">0</p>
+  </div>
+
+  <div class="summary-card">
+    <h4>Overall Progress</h4>
+    <p id="overallProgress">0%</p>
+  </div>
+</section>
+      
+      <header class="topo">
+        <h2>Daily Tasks</h2>
+        <p>Your daily execution center — habits, consistency and progress.</p>
+      </header>
+
+      <section class="card">
+  <h3>Habit Grid</h3>
+
+  <div class="habit-form">
+    <input type="text" id="habitInput" placeholder="Type a new habit">
+    <button id="addHabitBtn">Add Habit</button>
+  </div>
+
+  <div class="habit-list" id="habitList">
+    <div class="habit-item">
+      <span>Workout</span>
+      <span>70%</span>
+    </div>
+
+    <div class="habit-item">
+      <span>Meditate 10 min</span>
+      <span>50%</span>
+    </div>
+
+    <div class="habit-item">
+      <span>Read 30 minutes</span>
+      <span>80%</span>
+    </div>
+
+    <div class="habit-item">
+      <span>Drink water</span>
+      <span>90%</span>
+    </div>
+  </div>
+</section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

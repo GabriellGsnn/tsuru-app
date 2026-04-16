@@ -14,69 +14,91 @@
       <h1 class="logo">Tsuru</h1>
 
       <nav class="menu">
-        <a href="#">Dashboard</a>
-        <a href="#">Habits</a>
-        <a href="#">Daily Tasks</a>
-        <a href="#">Notes</a>
+        <a href="#" class="menu-link active-link" data-page="dashboard">Dashboard</a>
+        <a href="#" class="menu-link" data-page="habits">Habits</a>
+        <a href="#" class="menu-link" data-page="tasks">Daily Tasks</a>
+        <a href="#" class="menu-link" data-page="notes">Notes</a>
       </nav>
     </aside>
 
     <main class="content">
+  <section id="dashboardPage" class="page">
+    <section class="summary">
+      <div class="summary-card">
+        <h4>Total Habits</h4>
+        <p id="totalHabits">0</p>
+      </div>
 
-      <section class="summary">
-  <div class="summary-card">
-    <h4>Total Habits</h4>
-    <p id="totalHabits">0</p>
+      <div class="summary-card">
+        <h4>Completed Today</h4>
+        <p id="completedToday">0</p>
+      </div>
+
+      <div class="summary-card">
+        <h4>Overall Progress</h4>
+        <p id="overallProgress">0%</p>
+      </div>
+    </section>
+
+    <header class="topo">
+      <h2>Dashboard</h2>
+      <p>Your self-development overview.</p>
+    </header>
+
+    <section class="card">
+      <h3>Welcome to Tsuru</h3>
+      <p>
+        Tsuru helps you organize your habits, track your progress,
+        and build consistency in your daily life.
+      </p>
+    </section>
+  </section>
+
+  <section id="habitsPage" class="page">
+    <header class="topo">
+      <h2>Habits</h2>
+      <p>Track your weekly consistency and build strong habits.</p>
+    </header>
+
+    <section class="card">
+      <h3>Habit Grid</h3>
+
+      <div class="habit-form">
+        <input type="text" id="habitInput" placeholder="Type a new habit">
+        <button id="addHabitBtn">Add Habit</button>
+      </div>
+
+      <div class="habit-list" id="habitList"></div>
+    </section>
+  </section>
+
+  <section id="tasksPage" class="page">
+    <header class="topo">
+      <h2>Daily Tasks</h2>
+      <p>Organize what needs to be done today.</p>
+    </header>
+
+    <section class="card">
+      <h3>Tasks</h3>
+      <p>Daily tasks section coming soon.</p>
+    </section>
+  </section>
+
+  <section id="notesPage" class="page">
+    <header class="topo">
+      <h2>Notes</h2>
+      <p>Keep your ideas and quick notes in one place.</p>
+    </header>
+
+    <section class="card">
+      <h3>Notes</h3>
+      <p>Notes section coming soon.</p>
+    </section>
+  </section>
+</main>
+
   </div>
-
-  <div class="summary-card">
-    <h4>Completed Today</h4>
-    <p id="completedToday">0</p>
-  </div>
-
-  <div class="summary-card">
-    <h4>Overall Progress</h4>
-    <p id="overallProgress">0%</p>
-  </div>
-</section>
-      
-      <header class="topo">
-        <h2>Daily Tasks</h2>
-        <p>Your daily execution center — habits, consistency and progress.</p>
-      </header>
-
-      <section class="card">
-  <h3>Habit Grid</h3>
-
-  <div class="habit-form">
-    <input type="text" id="habitInput" placeholder="Type a new habit">
-    <button id="addHabitBtn">Add Habit</button>
-  </div>
-
-  <div class="habit-list" id="habitList">
-    <div class="habit-item">
-      <span>Workout</span>
-      <span>70%</span>
-    </div>
-
-    <div class="habit-item">
-      <span>Meditate 10 min</span>
-      <span>50%</span>
-    </div>
-
-    <div class="habit-item">
-      <span>Read 30 minutes</span>
-      <span>80%</span>
-    </div>
-
-    <div class="habit-item">
-      <span>Drink water</span>
-      <span>90%</span>
-    </div>
-  </div>
-</section>
 
   <script src="script.js"></script>
-
 </body>
 </html>
